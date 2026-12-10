@@ -2,9 +2,15 @@
 
 ## What you need
 - A Mac (Apple silicon or Intel) or a Windows 10/11 PC
-- [Claude Code](https://claude.com/claude-code), in the terminal or in the Claude desktop app
+- Claude Pro or Max, with Claude Code in the Claude desktop app (step 0 below) or in the terminal
 - Python 3.12 from [python.org](https://www.python.org/downloads/). Setup tells you if it's missing
 - About 2 GB free and an internet connection for the first setup
+
+## 0. Get Claude (skip this if you already use Claude Code)
+New to Claude? This takes about 5 minutes.
+1. **Get a paid plan:** Claude Pro or Max, at [claude.com/pricing](https://claude.com/pricing). The free plan doesn't include Claude Code, and Claude Code is what edits your reels.
+2. **Install the Claude desktop app** for Mac or Windows from [claude.ai/download](https://claude.ai/download). Open it and sign in with the same account.
+3. **Open the Code tab** in the app. If it asks for a folder, pick your Documents folder. You type everything below into this Code tab.
 
 ## 1. Download and unzip
 [Download the free Starter](https://github.com/agentfx-studio-adithya/agentfx-starter/releases/latest/download/AgentFX-Starter.zip).
