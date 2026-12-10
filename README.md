@@ -2,6 +2,8 @@
 
 One page per reel. Comment the word on the reel, or open it here.
 
+**SETUP**: [Set up Claude as your video editor (free, from zero)](claude-editing/)
+
 | Word | Reel | Guide |
 |---|---|---|
 | **HOOK** | Day 1 | [How I put the hook word behind my head](hook/) |
