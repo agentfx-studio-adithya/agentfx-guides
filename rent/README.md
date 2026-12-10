@@ -2,6 +2,8 @@
 
 ![price-tag, before and after](rent.gif)
 
+**In this edit:** pop captions, price tag, zoom punch (free Starter) · colour grade, outline word, flash, spotlight, glowing outline (full Studio)
+
 From the Day 11 reel on @agentfx.studio: "Say the rent, and let them see it."
 
 ## When to use it

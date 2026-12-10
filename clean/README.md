@@ -2,6 +2,8 @@
 
 ![captions-clean, before and after](clean.gif)
 
+**In this edit:** clean captions (free Starter) · colour grade, slow push, background blur, shine title, light leak (full Studio)
+
 From the Day 10 reel on @agentfx.studio: "Selling a quiet, high-end apartment? Loud captions make it look cheap."
 
 ## When to use it

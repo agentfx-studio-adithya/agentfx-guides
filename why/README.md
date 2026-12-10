@@ -2,6 +2,8 @@
 
 ![big-word, before and after](why.gif)
 
+**In this edit:** pop captions, big word, zoom punch (free Starter) · colour grade, slow push, zoom blur, two-tone room, echo trail, question sticker, spotlight (full Studio)
+
 From the Day 12 reel on @agentfx.studio: "Start with a question, and put the question word right behind your head."
 
 ## When to use it

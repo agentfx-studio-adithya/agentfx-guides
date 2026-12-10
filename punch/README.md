@@ -2,6 +2,8 @@
 
 ![zoom-punch, before and after](punch.gif)
 
+**In this edit:** zoom punch (free Starter) · colour grade, bold captions, neon word, flash, camera shake (full Studio)
+
 From the Day 7 reel on @agentfx.studio: "These are the effects I built for myself. Tomorrow, 7 of them are free."
 
 ## When to use it

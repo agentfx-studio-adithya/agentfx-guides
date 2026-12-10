@@ -2,6 +2,8 @@
 
 ![payment-plan, before and after](plan.gif)
 
+**In this edit:** pop captions, payment plan, zoom punch (free Starter) · colour grade, slow push, flash, spotlight, glowing outline (full Studio)
+
 From the Day 4 reel on @agentfx.studio: "Before a big buyer meets you, they open your Instagram. What do they see?"
 
 ## When to use it

@@ -2,6 +2,8 @@
 
 ![listing-card, before and after](card.gif)
 
+**In this edit:** pop captions, listing card, zoom punch (free Starter) · colour grade, headline, swipe reveal, background blur (full Studio)
+
 From the Day 5 reel on @agentfx.studio: "You bought the templates. 30 seconds of video still takes all evening."
 
 ## When to use it

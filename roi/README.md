@@ -2,6 +2,8 @@
 
 ![counter, before and after](roi.gif)
 
+**In this edit:** pop captions, counter, zoom punch (free Starter) · colour grade, zoom blur, camera shake, spotlight (full Studio)
+
 From the Day 13 reel on @agentfx.studio: "POV: a colleague asks who edits your reels."
 
 ## When to use it

@@ -2,6 +2,8 @@
 
 ![big-word, before and after](hook.gif)
 
+**In this edit:** pop captions, big word, zoom punch (free Starter) · colour grade, slow push, two-tone room, zoom blur, glowing outline, spotlight (full Studio)
+
 From the Day 1 reel on @agentfx.studio: "It's 11 at night. You did 4 viewings today and filmed this between 2 of them."
 
 ## When to use it

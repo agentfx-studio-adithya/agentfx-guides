@@ -2,6 +2,8 @@
 
 ![price-tag, before and after](price.gif)
 
+**In this edit:** pop captions, price tag (free Starter) · colour grade, headline, zoom blur, camera shake, glowing outline (full Studio)
+
 From the Day 2 reel on @agentfx.studio: "You said the price out loud. Did anyone actually see it?"
 
 ## When to use it

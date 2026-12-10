@@ -2,6 +2,8 @@
 
 ![payment-plan + captions-pop, before and after](roast.gif)
 
+**In this edit:** pop captions, payment plan, zoom punch (free Starter) · colour grade, word stack, zoom blur, two-tone room (full Studio)
+
 From the Day 14 reel on @agentfx.studio: "This is a reel I posted last year. I'd give it a 3. Same clip, now."
 
 ## When to use it

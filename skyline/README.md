@@ -2,6 +2,8 @@
 
 ![skyline, before and after](skyline.gif)
 
+**In this edit:** pop captions, skyline (free Starter) · colour grade, word stack, light leak, slow push (full Studio)
+
 From the Day 6 reel on @agentfx.studio: "Filmed it in the office between viewings? Say Dubai and let the skyline rise up behind you."
 
 ## When to use it

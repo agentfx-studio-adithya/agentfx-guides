@@ -2,6 +2,8 @@
 
 ![counter, before and after](count.gif)
 
+**In this edit:** pop captions, counter (free Starter) · colour grade, slow push, flash, camera shake, spotlight, glowing outline (full Studio)
+
 From the Day 3 reel on @agentfx.studio: "You know this market better than the agent with the flashy reels."
 
 ## When to use it

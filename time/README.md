@@ -2,6 +2,8 @@
 
 ![/fx auto, before and after](time.gif)
 
+**In this edit:** pop captions, zoom punch, big word, counter (free Starter) · colour grade, Dubai map fly-to, zoom blur, flash, spotlight (full Studio)
+
 From the Day 9 reel on @agentfx.studio: "My old way took hours. Today, 1 line."
 
 ## When to use it
